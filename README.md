@@ -6,7 +6,7 @@
 This project transforms 10,000 raw Amazon India e-commerce order records into a clear, management-ready Excel dashboard designed for a non-technical stakeholder (Ravi). It brings together overall sales and profit trends, category and product performance, order status and revenue loss, and payment, fulfillment, and state-wise performance in one place to support faster business decision-making.
 
 ## 2. Dataset
-- **Source file:** `data/Amazon_Sales_Data_India.xlsx` (unedited original dataset)
+- **Source file:** `Amazon_Sales_Data_India.xlsx` (unedited original dataset)
 - **Size:** 10,000 rows × 13 columns (`Order_ID`, `Order_Date`, `Category`, `Product`, `Quantity`, `Unit_Price_INR`, `Discount_Pct`, `Total_Sales_INR`, `Profit_INR`, `Payment_Method`, `Fulfillment`, `Order_Status`, `Ship_State`)
 - **Date range:** January 1, 2024 – August 30, 2026
 - **Brief sections covered:**
@@ -31,9 +31,9 @@ This project transforms 10,000 raw Amazon India e-commerce order records into a 
 - **Cancellation Rate %** = `=IFERROR(COUNTIF(Sheet1!L2:L10001,"Cancelled")/Total_Orders,0)` → **5.0%** (5.00%)
 
 ## 5. Dashboard preview
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](dashboard.png)
 
-*(A full-page PDF export is also available at [`screenshots/dashboard.pdf`](screenshots/dashboard.pdf).)*
+*(A full-page PDF export is also available at [`dashboard.pdf`](dashboard.pdf).)*
 
 ## 6. Key findings
 1. **Strong profitability with steady sales:** Across 10,000 orders (24,926 units), the business generated **₹15.58 Cr** in sales and **₹3.32 Cr** in profit (**21.29%** overall margin). Monthly sales peak in March, July, and October–November (reaching ₹64.4 L in July 2026) and dip in February and April.
@@ -48,7 +48,7 @@ This project transforms 10,000 raw Amazon India e-commerce order records into a 
 3. **Optimize fulfillment and payment mix:** Shift repeat-return Seller Flex and FBM SKUs into **Amazon (FBA)**, and incentivize **UPI** and **Amazon Pay Later** at checkout to improve completion rates and margins.
 
 ## 8. How to use the dashboard
-Open `dashboard/Amazon_India_Dashboard.xlsx` in Microsoft Excel or WPS Office:
+Open `Amazon_India_Dashboard.xlsx` in Microsoft Excel or WPS Office:
 - **`Executive Dashboard`:** Displays 12 live KPI cards (financial & order status), Category Performance Summary table, Category Sales & Profit bar chart, Monthly Trend line chart, and a concise Recommendation box.
 - **`Sales & Trend`:** Annual and monthly breakdowns with an embedded trend chart.
 - **`Category & Products`:** Category loss breakdown and all 25 products ranked by sales with a Top 10 horizontal bar chart.
